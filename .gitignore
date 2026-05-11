@@ -427,3 +427,18 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Pulperia monorepo
+.env.*
+!.env.example
+node_modules/
+dist/
+build/
+coverage/
+.expo/
+.expo-shared/
+web-build/
+.docker-data/
+*.bak
+*.mdf
+*.ldf

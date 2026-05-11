@@ -1,0 +1,22 @@
+{
+  "name": "@pulperia/node-services",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "services/*",
+    "shared"
+  ],
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --check .",
+    "format:write": "prettier --write .",
+    "dev:notifications": "npm --workspace @pulperia/notifications-service run dev",
+    "dev:pricing": "npm --workspace @pulperia/pricing-service run dev"
+  },
+  "devDependencies": {
+    "@eslint/js": "latest",
+    "eslint": "latest",
+    "prettier": "latest"
+  }
+}

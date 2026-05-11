@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Pulperia Mobile",
+    "slug": "pulperia-mobile",
+    "scheme": "pulperia",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#172033"
+      }
+    },
+    "plugins": ["expo-router"]
+  }
+}
